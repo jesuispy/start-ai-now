@@ -12,13 +12,15 @@
 
 ## 🧭 Quick Navigation
 
-- [Active Learning Tracks](#-active-learning-tracks)
-- [How This Repo Works](#-how-this-repo-works)
-- [Engineering Standards](#-engineering-standards)
+- [Active Learning Tracks](#active-learning-tracks)
+- [How This Repo Works](#how-this-repo-works)
+- [Engineering Standards](#engineering-standards)
 - [Repository Contract (`AGENTS.md`)](./AGENTS.md)
 - [License](./LICENSE)
 
 ---
+
+<a id="active-learning-tracks"></a>
 
 ## 📂 Active Learning Tracks
 
@@ -31,6 +33,8 @@
 
 ---
 
+<a id="how-this-repo-works"></a>
+
 ## ⚙️ How This Repo Works
 
 Every project here is a **modified, independently implemented version**—never a raw tutorial dump.
@@ -40,6 +44,8 @@ Every project here is a **modified, independently implemented version**—never 
 - **LLM-Agnostic:** Governed by a single model-neutral [`AGENTS.md`](./AGENTS.md) contract so any coding agent (Claude Code, Cursor, Codex, Gemini CLI, etc.) follows the exact same rules.
 
 ---
+
+<a id="engineering-standards"></a>
 
 ## 🛡️ Engineering Standards
 
