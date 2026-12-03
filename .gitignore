@@ -43,3 +43,6 @@ test-results/
 .DS_Store
 Thumbs.db
 *.log
+
+# Local Review Snapshots
+.reviews/

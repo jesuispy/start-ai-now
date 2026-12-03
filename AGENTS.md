@@ -4,14 +4,14 @@
 This is a public AI engineering portfolio monorepo containing **modified, independently implemented builds and workflows**. Do not commit raw tutorial copies, verbatim paid course materials, or placeholder projects.
 
 ## 2. Repository Structure
-- **Track-Based Layout:** Group projects under top-level learning tracks (starting with `agentic-engineering/`). Never place individual modules at the repository root.
+- **Track-Based Layout:** Group projects under top-level learning tracks (starting with `agentic-engineering/`). Never place individual modules at the repository root (`scripts/` is reserved for repository tooling).
 - **Just-In-Time Folders:** Never create empty placeholder directories for future tracks or modules. Create a folder only when committing finished work.
 - **Self-Contained Projects:** Every application folder manages its own `package.json` or `pyproject.toml`, lockfile, `.env.example`, and local `README.md`. Never share root application dependencies.
 - **Naming:** Name folders after the customized project—not the course title. Keep module numbers in the track's `README.md` index, not in folder names.
 
 ## 3. Two-Tier Rigor Standard
 Apply rigor proportionate to the project's engineering signal:
-- **Tier 1 (Workflow Runbooks & UI Builds):** Commit the working modified build or reproducible runbook, version-controlled agent configs (`CLAUDE.md`, `.claude/`, `.cursor/rules/`), and a concise `README.md` with Setup, Execution, and **My Modifications**.
+- **Tier 1 (Workflow Runbooks & UI Builds):** Commit the working modified build or reproducible runbook, version-controlled agent configs (`CLAUDE.md`, `.claude/`, `.cursor/rules/`), and a concise `README.md` with Overview, Setup, Execution, and **My Modifications**.
 - **Tier 2 (Core Systems, Data, & AI Builds — e.g., Full-Stack Backend, PostGIS, `pgvector` Semantic Memory, Audit Harnesses, Multi-Agent Systems):** Include everything in Tier 1 plus automated `tests/` or `evals/` with real recorded results (e.g., pass/fail counts, `recall@k`, p95 latency, or defect detection).
 
 ## 4. Anti-Hallucination & Evidence Rules
@@ -29,7 +29,7 @@ Apply rigor proportionate to the project's engineering signal:
 When the user says `ship` (or `review and ship`)—with no folder path or module number provided—automatically execute these steps:
 
 1. **Discover State & What's New:**
-   - Run `git status --porcelain` and `git diff --name-only HEAD` to find all untracked or modified project directories since the last commit.
+   - Run `git status --porcelain -uall` and `git diff --name-only HEAD` to find all untracked or modified project directories since the last commit.
    - Compare existing folders on disk against the index tables in `README.md` and `agentic-engineering/README.md` to detect unlinked or newly completed work.
    - Read each detected project's `README.md` to infer its track, module row (`M1`–`M13`), and rigor tier (`Tier 1` or `Tier 2`). Ask a clarifying question only if the module mapping is genuinely ambiguous.
 2. **Audit & Validate:**
@@ -45,3 +45,7 @@ When the user says `ship` (or `review and ship`)—with no folder path or module
 5. **Handoff & Approval Gate:**
    - Output a concise **Audit Summary** (what was detected, pass/fail checks, any issues to fix) and the sitemap `git diff`.
    - Provide the exact `git add`, Conventional Commit, and `git push` commands—stopping before staging or pushing anything.
+
+## 7. Automated State Snapshot Helper
+- **Script:** `scripts/pack-review.sh` generates a timestamped Markdown evaluation packet inside `.reviews/` (ignored by Git).
+- **Local Agent Trigger:** When asked to `plan` or `snapshot` next steps, run `./scripts/pack-review.sh --auto`, read the generated file in `.reviews/`, ask the user what they want to build or evaluate if the working tree is clean, and execute the 4-part Principal Systems Architect & Production Readiness Review.
