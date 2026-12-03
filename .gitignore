@@ -1,0 +1,45 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AI / ML Artifacts & Experiment Logs
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+*.onnx
+*.ckpt
+wandb/
+mlruns/
+
+# Local Agent & Test Artifacts
+.claude/settings.local.json
+playwright-report/
+test-results/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log
