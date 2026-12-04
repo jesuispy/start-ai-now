@@ -7,7 +7,7 @@ This is a public AI engineering portfolio monorepo containing **modified, indepe
 - **Track-Based Layout:** Group projects under top-level learning tracks (starting with `agentic-engineering/`). Never place individual modules at the repository root (`scripts/` is reserved for repository tooling).
 - **Just-In-Time Folders:** Never create empty placeholder directories for future tracks or modules. Create a folder only when committing finished work.
 - **Self-Contained Projects:** Every application folder manages its own `package.json` or `pyproject.toml`, lockfile, `.env.example`, and local `README.md`. Never share root application dependencies.
-- **Naming:** Name folders after the customized project—not the course title. Keep module numbers in the track's `README.md` index, not in folder names.
+- **Naming:** Prefix folders with a zero-padded two-digit module number followed by a descriptive project or workflow slug (`NN-<slug>/`, e.g., `01-spec-driven-site-workflow/`). Never commit verbatim course syllabus titles.
 
 ## 3. Two-Tier Rigor Standard
 Apply rigor proportionate to the project's engineering signal:
@@ -31,9 +31,9 @@ When the user says `ship` (or `review and ship`)—with no folder path or module
 1. **Discover State & What's New:**
    - Run `git status --porcelain -uall` and `git diff --name-only HEAD` to find all untracked or modified project directories since the last commit.
    - Compare existing folders on disk against the index tables in `README.md` and `agentic-engineering/README.md` to detect unlinked or newly completed work.
-   - Read each detected project's `README.md` to infer its track, module row (`M1`–`M13`), and rigor tier (`Tier 1` or `Tier 2`). Ask a clarifying question only if the module mapping is genuinely ambiguous.
+   - Read each detected project's folder prefix (`01-`–`13-`) and `README.md` to infer its track, module row (`M1`–`M13`), and rigor tier (`Tier 1` or `Tier 2`). Ask a clarifying question only if the module mapping is genuinely ambiguous.
 2. **Audit & Validate:**
-   - Verify the project sits inside its proper track folder and uses a custom project name rather than a course title.
+   - Verify the project sits inside its proper track folder and uses the `NN-<slug>/` naming format (two-digit module prefix + descriptive project or workflow name).
    - Check the project's `README.md` for: Overview, Setup, Execution/Runbook, and **My Modifications** (3–4 evidence-backed bullets).
    - For **Tier 2** projects, confirm automated `tests/` or `evals/` exist, run them if the local environment supports it, and verify real results are recorded (or mark `NOT RUN` with exact commands).
 3. **Hygiene Scan:**
