@@ -6,7 +6,7 @@
 > Modified, independently implemented builds and reproducible workflows inspired by the Zero To Mastery *Agentic Engineering Bootcamp*.
 
 ![Track](https://img.shields.io/badge/track-01--Agentic%20Engineering-blueviolet)
-![Progress](https://img.shields.io/badge/progress-0%2F12%20builds-yellow)
+![Progress](https://img.shields.io/badge/progress-1%2F12%20builds-yellow)
 ![Standard](https://img.shields.io/badge/contract-AGENTS.md-orange)
 
 ---
@@ -17,7 +17,7 @@
 
 | Module | Focus Area | Rigor | Status | Jump In |
 | :--- | :--- | :--- | :--- | :--- |
-| **M1** | Spec-Driven Project Workflow (PRD, Contracts, Audit) | Tier 1 | 🟡 In Progress | — |
+| **M1** | Spec-Driven Project Workflow (PRD, Contracts, Audit) | Tier 1 | 🟢 Complete | [`01-spec-driven-site-workflow/`](./01-spec-driven-site-workflow/) |
 | **M2** | CLI Agent Fundamentals, Permissions & Worktrees | Tier 1 | ⚪ Planned | — |
 | **M3** | Desktop Agent Sessions & Visual Diff Review | Tier 1 | ⚪ Planned | — |
 | **M4–M5** | Full-Stack AI Email App (Backend + UI, OAuth2, RLS) | **Tier 2** | ⚪ Planned | — |
