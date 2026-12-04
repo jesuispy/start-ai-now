@@ -159,8 +159,7 @@ cat AGENTS.md >> "$OUT_FILE"
   fi
 } >> "$OUT_FILE"
 
-if command -v pbcopy >/dev/null 2>&1; then
-  pbcopy < "$OUT_FILE"
+if command -v pbcopy >/dev/null 2>&1 && pbcopy < "$OUT_FILE" 2>/dev/null; then
   CLIP_MSG="and copied to clipboard"
 else
   CLIP_MSG=""
